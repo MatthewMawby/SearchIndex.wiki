@@ -22,7 +22,7 @@ provide. The diagram below should help provide some clarity on how Indexing
 interacts with the other components.
 
 **Indexing Overview**  
-![Indexing Overview](assets/overview.png)  
+![Indexing Overview](https://github.com/MatthewMawby/SearchIndex/blob/master/assets/overview.png)  
 
 ## Constraints
 When designing any large scale data storage service there are certain trade-offs
